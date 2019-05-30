@@ -1,1 +1,0 @@
-![画像の説明](https://github.com/joeeee44/dotfiles/wiki/images/coc.nvim.gif)
